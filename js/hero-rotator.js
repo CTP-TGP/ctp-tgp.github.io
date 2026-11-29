@@ -1,5 +1,5 @@
 /* Hero banner rotators — CTP The Great Pyramid Project & Campus.
-   Two rotators, same specs: 12 landscape pyramid renders from
+   Two rotators, same specs: 11 landscape pyramid renders from
    static/assets/gallery/landscape/. Crossfade/dissolve: two stacked
    <img> layers, .on class swap, 2s opacity transition (see
    corporate.css .hero-slide). Toggle arrows step one slide and restart
@@ -14,7 +14,6 @@
     {"src": "assets/gallery/landscape/pyramid-campus-dusk-beam.jpg", "alt": "CTPHQ pyramid with light beam at dusk"},
     {"src": "assets/gallery/landscape/pyramid-campus-dusk-lawn.jpg", "alt": "CTPHQ pyramid campus at dusk over lawns and ponds"},
     {"src": "assets/gallery/landscape/pyramid-campus-dusk-residential.jpg", "alt": "CTPHQ pyramid campus at dusk with residential buildings"},
-    {"src": "assets/gallery/landscape/pyramid-campus-dusk-ufo.jpg", "alt": "CTPHQ pyramid campus at dusk"},
     {"src": "assets/gallery/landscape/pyramid-campus-night-twin-beams.jpg", "alt": "CTPHQ pyramid campus at night with twin light beams"},
     {"src": "assets/gallery/landscape/pyramid-campus-night-circular.jpg", "alt": "CTPHQ pyramid campus at night with circular buildings"},
     {"src": "assets/gallery/landscape/pyramid-tower-sunset-beam.jpg", "alt": "CTPHQ pyramid tower at sunset with light beam"},
