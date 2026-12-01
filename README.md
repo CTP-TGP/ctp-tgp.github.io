@@ -20,5 +20,5 @@ Part of the CTPVerse: https://ctpverse.github.io/
 - CTP-PSY: https://ctp-psy.github.io/
 - CTPETEAMS: https://ctpeteams.github.io/
 - CTPIDM: https://ctpidm.github.io/
-- The Great Pyramid Project & Campus: https://ctp-tgp.github.io/
+- CTPTGP: The Great Pyramid Project & Campus: https://ctp-tgp.github.io/
 - CTPENN: https://ctpenn.github.io/
