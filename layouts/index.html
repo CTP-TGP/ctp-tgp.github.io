@@ -86,6 +86,12 @@
   <option value="convergence-medium-dark">CTP Clay Medium Dark</option>
   <option value="convergence-dark">CTP Clay Dark</option>
   <option value="corporate">CTP Gold</option>
+  <option value="l-files-dark">CTP L-Files News Dark</option>
+  <option value="l-files-white">CTP L-Files News Light</option>
+  <option value="l-files-ctp-light">CTP L-Files Light</option>
+  <option value="l-files-ctp-medium">CTP L-Files Medium</option>
+  <option value="l-files-ctp-medium-dark">CTP L-Files Medium Dark</option>
+  <option value="l-files-ctp-dark">CTP L-Files Dark</option>
         </select>
       </div>
     </div>
@@ -94,8 +100,8 @@
   <main>
     <section class="hero-banner" aria-label="CTP The Great Pyramid Project &amp; Campus — images">
       <div class="hero-banner-rotator" style="position:relative; width:100%; height:420px; overflow:hidden; border-radius:12px;">
-        <img id="hero-wide-img-a" class="hero-slide" src="assets/gallery/landscape/pyramid-campus-aerial-hero.jpg" alt="CTP The Great Pyramid Project &amp; Campus — aerial view at dusk" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:opacity 2s ease;" />
-        <img id="hero-wide-img-b" class="hero-slide" src="" alt="" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:opacity 2s ease;" />
+        <picture><source media="(max-width: 800px)" srcset="assets/gallery/landscape/pyramid-campus-aerial-hero-800.jpg" /><img id="hero-wide-img-a" class="hero-slide" src="assets/gallery/landscape/pyramid-campus-aerial-hero.jpg" srcset="assets/gallery/landscape/pyramid-campus-aerial-hero-800.jpg 800w, assets/gallery/landscape/pyramid-campus-aerial-hero.jpg 1280w" sizes="(max-width: 800px) 100vw, 1280px" alt="CTP The Great Pyramid Project &amp; Campus — aerial view at dusk" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:opacity 2s ease;" /></picture>
+        <picture><source media="(max-width: 800px)" /><img id="hero-wide-img-b" class="hero-slide" alt="" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:opacity 2s ease;" /></picture>
         <button id="hero-wide-prev" type="button" aria-label="Previous image" style="position:absolute; left:12px; top:50%; transform:translateY(-50%); z-index:3; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,0.5); background:rgba(10,31,60,0.55); color:#fff; font-size:22px; line-height:1; cursor:pointer;">&#8249;</button>
         <button id="hero-wide-next" type="button" aria-label="Next image" style="position:absolute; right:12px; top:50%; transform:translateY(-50%); z-index:3; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,0.5); background:rgba(10,31,60,0.55); color:#fff; font-size:22px; line-height:1; cursor:pointer;">&#8250;</button>
       </div>
@@ -109,8 +115,8 @@
         <p style="margin-top:20px;"><a href="assets/pitch-deck/CTP-The-Great-Pyramid-Project-Campus-Pitch-Deck.pdf" target="_blank" rel="noopener" style="display:inline-block; padding:12px 28px; border:1px solid var(--line); border-radius:8px; background:var(--surface); color:var(--text); font-weight:600; text-decoration:none;">Download the pitch deck (PDF)</a></p>
       </div>
       <div class="hero-rotator" style="position:relative; min-height:420px; overflow:hidden;">
-        <img id="hero-img-a" class="hero-slide" src="assets/gallery/landscape/pyramid-campus-aerial-hero.jpg" alt="CTP The Great Pyramid Project &amp; Campus — aerial view at dusk" style="position:absolute; inset:0; width:100%; height:100%; min-height:420px; object-fit:cover; display:block; transition:opacity 2s ease;" />
-        <img id="hero-img-b" class="hero-slide" src="" alt="" style="position:absolute; inset:0; width:100%; height:100%; min-height:420px; object-fit:cover; display:block; transition:opacity 2s ease;" />
+        <picture><source media="(max-width: 800px)" srcset="assets/gallery/landscape/pyramid-campus-aerial-hero-800.jpg" /><img id="hero-img-a" class="hero-slide" src="assets/gallery/landscape/pyramid-campus-aerial-hero.jpg" srcset="assets/gallery/landscape/pyramid-campus-aerial-hero-800.jpg 800w, assets/gallery/landscape/pyramid-campus-aerial-hero.jpg 1280w" sizes="(max-width: 800px) 100vw, 1280px" alt="CTP The Great Pyramid Project &amp; Campus — aerial view at dusk" style="position:absolute; inset:0; width:100%; height:100%; min-height:420px; object-fit:cover; display:block; transition:opacity 2s ease;" /></picture>
+        <picture><source media="(max-width: 800px)" /><img id="hero-img-b" class="hero-slide" alt="" style="position:absolute; inset:0; width:100%; height:100%; min-height:420px; object-fit:cover; display:block; transition:opacity 2s ease;" /></picture>
         <button id="hero-prev" type="button" aria-label="Previous image" style="position:absolute; left:12px; top:50%; transform:translateY(-50%); z-index:3; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,0.5); background:rgba(10,31,60,0.55); color:#fff; font-size:22px; line-height:1; cursor:pointer;">&#8249;</button>
         <button id="hero-next" type="button" aria-label="Next image" style="position:absolute; right:12px; top:50%; transform:translateY(-50%); z-index:3; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,0.5); background:rgba(10,31,60,0.55); color:#fff; font-size:22px; line-height:1; cursor:pointer;">&#8250;</button>
         <div style="position:absolute; left:0; right:0; bottom:0; z-index:2; background:linear-gradient(180deg, rgba(10,31,60,0), rgba(10,31,60,0.85)); padding:48px 32px 24px; text-align:center; pointer-events:none;">
@@ -148,7 +154,7 @@
     </section>
 
     <figure style="margin:0 0 36px;">
-      <img src="assets/gallery/landscape/pyramids-comparison-infographic.jpg" alt="Iconic pyramids comparison — Great Pyramid of Giza 450 ft, Luxor Las Vegas 350 ft, Memphis Pyramid 321 ft, CTPHQ Pyramid proposed 550–600 ft" style="display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--line);" />
+      <picture><source media="(max-width: 800px)" srcset="assets/gallery/landscape/pyramids-comparison-infographic-800.jpg" /><img src="assets/gallery/landscape/pyramids-comparison-infographic.jpg" srcset="assets/gallery/landscape/pyramids-comparison-infographic-800.jpg 800w, assets/gallery/landscape/pyramids-comparison-infographic.jpg 1536w" sizes="(max-width: 800px) 100vw, 1536px" alt="Iconic pyramids comparison — Great Pyramid of Giza 450 ft, Luxor Las Vegas 350 ft, Memphis Pyramid 321 ft, CTPHQ Pyramid proposed 550–600 ft" style="display:block; width:100%; height:auto; border-radius:12px; border:1px solid var(--line);" /></picture>
       <figcaption style="margin-top:10px; font-size:13.5px; color:var(--muted); text-align:center;">Iconic pyramids comparison — CTPHQ at core scale surpasses the Great Pyramid of Giza, the Luxor Las Vegas, and the Memphis Pyramid. Conceptual illustration.</figcaption>
     </figure>
 
@@ -216,7 +222,7 @@
 
   <footer class="site-footer">
     <span>CTP The Great Pyramid Project™ — Conscious Translational Physics · CTP Energy</span>
-    <span><a href="https://ctpverse.github.io/">CTPVerse</a> · <a href="https://ctpverse.github.io/">CTPVerse Dashboard</a></span>
+    <span><a href="https://ctpverse.github.io/">CTPVerse</a></span>
     <span>Contact: <a href="mailto:pyramid@ctp-energy.com">pyramid@ctp-energy.com</a> · Investors: <a href="mailto:investors@ctp-energy.com">investors@ctp-energy.com</a> · Media: <a href="mailto:media@ctp-energy.com">media@ctp-energy.com</a></span>
   </footer>
 

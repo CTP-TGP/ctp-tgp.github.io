@@ -29,10 +29,26 @@
     var cur = a, nxt = b, idx = 0;
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var order = [slides[0]].concat(shuffle(slides.slice(1)));
-    function preload(src) { var im = new Image(); im.src = src; }
+    function mobileSrc(src) { return src.replace(/\.jpg$/, '-800.jpg'); }
+    function setSlide(img, s) {
+      /* Mobile delivery: the <picture> media query serves the -800 file on
+         phones regardless of DPR. Set the <source> first, then the img's
+         srcset/src, so the browser picks from the picture sources. */
+      var pic = img.parentNode;
+      var source = pic ? pic.querySelector('source') : null;
+      if (source) source.setAttribute('srcset', mobileSrc(s.src));
+      img.setAttribute('srcset', mobileSrc(s.src) + ' 800w, ' + s.src + ' 1280w');
+      img.src = s.src;
+      img.alt = s.alt;
+    }
+    function preload(src) {
+      var im = new Image();
+      if (window.matchMedia && window.matchMedia('(max-width: 800px)').matches) { im.src = mobileSrc(src); }
+      else { im.src = src; }
+    }
     function show(i) {
       var s = order[i];
-      nxt.src = s.src; nxt.alt = s.alt;
+      setSlide(nxt, s);
       nxt.classList.add("on"); cur.classList.remove("on");
       var t = cur; cur = nxt; nxt = t;
       preload(order[(i + 1) % order.length].src);
@@ -42,7 +58,7 @@
       show(idx);
       restart();
     }
-    a.src = order[0].src; a.alt = order[0].alt; a.classList.add("on");
+    setSlide(a, order[0]); a.classList.add("on");
     preload(order[1].src);
     if (reduce) {
       if (prevBtn) prevBtn.addEventListener("click", function () { goTo(idx - 1); });
